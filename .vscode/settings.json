@@ -3,6 +3,9 @@
     "*.hpp": "cpp",
     "*.cpp": "cpp"
   },
+  // Tab
+  // : tab as 2 spaces
+  "editor.tabSize": 2,
   // Disable IntelliSense from Microsoft
   "C_Cpp.intelliSenseEngine": "disabled",
   // clangd
